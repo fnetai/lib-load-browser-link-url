@@ -1,0 +1,10 @@
+targets:
+  - name: npm
+    enabled: true
+    deploy:
+      params:
+        name: "@flownet/lib-load-browser-link-url"
+        version: 0.1.2
+    build:
+      id: 6db46ed5-6f00-418e-af7f-4f0f25676b0b
+      ts: 1694166993460
