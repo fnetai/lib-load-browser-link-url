@@ -1,0 +1,10 @@
+name: lib-load-browser-link-url
+
+ai::name: "@fnet/load-browser-link-url"
+s::repo.url: https://github.com/fnetai/lib-load-browser-link-url.git
+
+features:
+  runtime:
+    type: bun
+  app: false
+  cli: false
